@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Penelitian Perilaku Pengguna Media Sosial</title></head>
+<title>Survey Informasi di Media Sosial</title></head>
 <body style="font-family:Arial,sans-serif;text-align:center;padding:18vh 20px 0">
-<p id="p">Mohon tunggu sebentar...</p>
+<p id="p">terima kasih sudah bersedia berpartisipasi! ^^ tunggu sebentar yaa... kami alihkan kamu ke lembar kuesionernya.</p>
 <script>
 var WEBAPP = 'https://script.google.com/macros/s/AKfycbxP0K_gxuDNSL9VYcthVldyVldCTpTbFfNvVI9uAISPFpHUjz1I6Bg1SpguFZwU8XBBIg/exec';
 var FORM   = 'https://docs.google.com/forms/d/e/1FAIpQLSc1-239aWO74dhRyF8GBM5Np4q5nWZ9bJO3fWJ3ltBjVRbauw/viewform';
@@ -11,6 +11,6 @@ var ENTRY  = 'entry.1413042800';
 fetch(WEBAPP).then(function(r){return r.json();}).then(function(d){
   location.replace(FORM + '?usp=pp_url&' + ENTRY + '=' + encodeURIComponent(d.kode));
 }).catch(function(){
-  document.getElementById('p').textContent = 'Terjadi gangguan. Silakan muat ulang halaman ini.';
+  document.getElementById('p').textContent = 'Maaf, sepertinya terjadi gangguan. Silakan muat ulang halaman ini. Jika tidak ada perubahan, hubungi peneliti melalui Instagram @ameerasys';
 });
 </script></body></html>
