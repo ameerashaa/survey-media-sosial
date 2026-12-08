@@ -1,2 +1,2 @@
 # ameera.github.io
-Penelitian Informasi di Media Sosial
+Survei Informasi Media Sosial
